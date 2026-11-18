@@ -119,7 +119,7 @@ variable "secret_region" {
 variable "application_commit" {
   type        = string
   description = "Immutable application Git commit. Updates require the documented guest upgrade procedure."
-  default     = "02d4d53fa74880706d2b0c5221dae0028185b72c"
+  default     = "45f5982aa71b89ae7307b641c796d9a7192ba5f5"
   validation {
     condition     = can(regex("^[0-9a-f]{40}$", var.application_commit))
     error_message = "Supply a full immutable Git commit SHA."
